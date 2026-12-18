@@ -1,0 +1,4 @@
+.env
+ad.json
+.venv/
+__pycache__/
